@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STORE YAHYA OUASMIA</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7f5;
+    color: #222;
+}
+
+header {
+    background: #006b35;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #004d27, #009447);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: #006b35;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+h2 {
+    color: #006b35;
+    margin-bottom: 35px;
+    font-size: 30px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 15px #00000012;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-6px);
+}
+
+.shirt {
+    width: 100%;
+    max-width: 220px;
+    height: 220px;
+    margin: auto;
+}
+
+.product h3 {
+    margin: 15px 0;
+}
+
+.price {
+    color: #00843d;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 15px;
+}
+
+.buy {
+    display: inline-block;
+    background: #00843d;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.delivery {
+    background: #e3f5e9;
+    color: #006b35;
+    padding: 35px 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.about {
+    line-height: 2;
+    background: white;
+}
+
+footer {
+    background: #003d20;
+    color: white;
+    padding: 35px 15px;
+    text-align: center;
+    line-height: 2;
+}
+
+footer a {
+    color: #a9f5c1;
+    text-decoration: none;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🦅 STORE YAHYA OUASMIA</div>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#produits">Produits</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="accueil">
+    <h1>Bienvenue chez STORE YAHYA OUASMIA</h1>
+    <p>La passion du Raja Club Athletic !</p>
+    <p>Découvrez nos maillots à seulement 99 DH.</p>
+    <a href="#produits" class="btn">Découvrir nos maillots</a>
+</div>
+
+<section id="produits">
+    <h2>Nos Maillots</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <svg class="shirt" viewBox="0 0 220 220">
+                <path d="M65 25 L25 48 L5 105 L43 120 L57 91 L57 205 L163 205 L163 91 L177 120 L215 105 L195 48 L155 25 L130 42 L90 42 Z"
+                fill="#07843d" stroke="#064b28" stroke-width="3"/>
+                <path d="M90 42 Q110 75 130 42" fill="none" stroke="white" stroke-width="5"/>
+                <path d="M70 44 L70 205 M90 44 L90 205 M110 48 L110 205 M130 44 L130 205 M150 44 L150 205"
+                stroke="white" stroke-width="7"/>
+                <text x="110" y="115" text-anchor="middle" fill="white" font-size="13" font-weight="bold">RAJA</text>
+                <text x="110" y="133" text-anchor="middle" fill="white" font-size="9">CA</text>
+            </svg>
+            <h3>Maillot Vert Classique</h3>
+            <p>Design vert et blanc</p>
+            <div class="price">99 DH</div>
+            <a class="buy" href="https://wa.me/212604553549?text=Bonjour%2C%20je%20veux%20commander%20le%20maillot%20vert">Commander</a>
+        </div>
+
+        <div class="product">
+            <svg class="shirt" viewBox="0 0 220 220">
+                <path d="M65 25 L25 48 L5 105 L43 120 L57 91 L57 205 L163 205 L163 91 L177 120 L215 105 L195 48 L155 25 L130 42 L90 42 Z"
+                fill="white" stroke="#064b28" stroke-width="3"/>
+                <path d="M90 42 Q110 75 130 42" fill="none" stroke="#07843d" stroke-width="5"/>
+                <path d="M65 48 L65 205 M85 48 L85 205 M105 48 L105 205 M125 48 L125 205 M145 48 L145 205"
+                stroke="#07843d" stroke-width="7"/>
+                <text x="110" y="115" text-anchor="middle" fill="#006b35" font-size="13" font-weight="bold">RAJA</text>
+                <text x="110" y="133" text-anchor="middle" fill="#006b35" font-size="9">CA</text>
+            </svg>
+            <h3>Maillot Blanc</h3>
+            <p>Élégance et fierté</p>
+            <div class="price">99 DH</div>
+            <a class="buy" href="https://wa.me/212604553549?text=Bonjour%2C%20je%20veux%20commander%20le%20maillot%20blanc">Commander</a>
+        </div>
+
+        <div class="product">
+            <svg class="shirt" viewBox="0 0 220 220">
+                <path d="M65 25 L25 48 L5 105 L43 120 L57 91 L57 205 L163 205 L163 91 L177 120 L215 105 L195 48 L155 25 L130 42 L90 42 Z"
+                fill="#087d40" stroke="#064b28" stroke-width="3"/>
+                <path d="M90 42 Q110 75 130 42" fill="none" stroke="#f1d35a" stroke-width="5"/>
+                <path d="M58 75 L163 75 M58 115 L163 115 M58 155 L163 155"
+                stroke="white" stroke-width="8"/>
+                <text x="110" y="105" text-anchor="middle" fill="#f1d35a" font-size="13" font-weight="bold">RAJA</text>
+                <text x="110" y="132" text-anchor="middle" fill="white" font-size="10">CA</text>
+            </svg>
+            <h3>Maillot Edition Spéciale</h3>
+            <p>Un style unique</p>
+            <div class="price">99 DH</div>
+            <a class="buy" href="https://wa.me/212604553549?text=Bonjour%2C%20je%20veux%20commander%20le%20maillot%20special">Commander</a>
+        </div>
+
+    </div>
+</section>
+
+<div class="delivery">
+    🚚 LIVRAISON GRATUITE PARTOUT AU MAROC !
+</div>
+
+<section class="about">
+    <h2>À propos de nous</h2>
+    <p>
+        Bienvenue chez STORE YAHYA OUASMIA !<br>
+        Une boutique dédiée aux supporters du Raja Club Athletic.<br>
+        Notre objectif est de vous proposer des maillots
+        à des prix accessibles.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contactez-nous</h2>
+    <p>Pour toute commande ou information :</p>
+    <br>
+    <p>📞 Téléphone : 0604553549</p>
+    <p>✉️ Email : yahyaouasmia@gmail.com</p>
+    <br>
+    <a class="buy" href="https://wa.me/212604553549">
+        Commander sur WhatsApp
+    </a>
+</section>
+
+<footer>
+    <h3>STORE YAHYA OUASMIA</h3>
+    <p>Présenté par Yahya Ouasmia</p>
+    <p>La passion du Raja, notre fierté !</p>
+    <p>© 2026 - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
